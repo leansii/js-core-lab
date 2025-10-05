@@ -4,6 +4,6 @@ export default defineConfig({
   test: {
     environment: 'node',
     reporters: ['default'],
-    include: ['tests/**/*.spec.ts'],
+    include: ['src/**/*.spec.ts'],
   },
 });

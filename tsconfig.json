@@ -1,17 +1,26 @@
 {
     "compilerOptions": {
         "target": "ES2022",
-        "module": "ES2022",
-        "moduleResolution": "bundler",
-        "esModuleInterop": true,
-        "forceConsistentCasingInFileNames": true,
-        "skipLibCheck": true,
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
         "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
         "rootDir": ".",
-        "outDir": "./dist"
+        "outDir": "./dist",
+        "types": [
+            "vitest/globals",
+            "node"
+        ],
+        "resolveJsonModule": true,
+        "isolatedModules": true
     },
     "include": [
-        "src",
-        "tests"
+        "src/**/*.ts"
+    ],
+    "exclude": [
+        "dist",
+        "node_modules"
     ]
 }
