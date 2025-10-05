@@ -1,0 +1,31 @@
+{
+  "name": "js-core-lab",
+  "version": "1.0.0",
+  "description": "Diary for practice JS Core",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "vitest --run",
+    "test:watch": "vitest",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leansii/js-core-lab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/leansii/js-core-lab/issues"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.4",
+    "@types/node": "^22.7.5",
+    "eslint": "^9.14.0",
+    "@typescript-eslint/eslint-plugin": "^8.8.1",
+    "@typescript-eslint/parser": "^8.8.1"
+  },
+  "homepage": "https://github.com/leansii/js-core-lab#readme"
+}
